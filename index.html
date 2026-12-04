@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vinal Sharma | Data Science & AI</title>
+  <meta name="description" content="Portfolio of Vinal Sharma, M.Sc. Data Science graduate working in AI, machine learning, generative AI and data analysis.">
+  <!-- Fonts and icons (loaded from the internet) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="nav">
+  <a class="brand" href="#home">Vinal Sharma</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav id="navLinks">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello">Hi, I'm</p>
+    <h1>Vinal Sharma</h1>
+    <p class="role">Data Science and AI/ML graduate<span class="cursor"></span></p>
+    <p class="lead">I build AI chatbots, RAG systems, recommendation systems and forecasting models, and I use Python and SQL to turn data into answers.</p>
+    <div class="btn-row">
+      <a class="btn primary" href="assets/Vinal_Resume.pdf" download><i class="fa-solid fa-download"></i> Download resume</a>
+      <a class="btn ghost" href="#projects">View projects</a>
+      <a class="btn ghost" href="#contact">Contact me</a>
+    </div>
+    <div class="socials">
+      <a href="https://linkedin.com/in/vinal-sharma-42556a314" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:vinal123sharma@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+917899745349" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+  </div>
+
+  <!-- Hero visual: the RAG pipeline Vinal has built, as a small animated diagram -->
+  <div class="pipeline" aria-label="Diagram of a RAG chatbot pipeline">
+    <p class="pipe-title">How my chatbots answer</p>
+    <div class="step"><i class="fa-solid fa-file-lines"></i><div><b>Documents</b><span>Cleaned and split into chunks</span></div></div>
+    <div class="step"><i class="fa-solid fa-bolt"></i><div><b>FAISS search</b><span>Finds the most relevant chunks</span></div></div>
+    <div class="step"><i class="fa-solid fa-brain"></i><div><b>LLM</b><span>Reads the context and the question</span></div></div>
+    <div class="step"><i class="fa-solid fa-comment-dots"></i><div><b>Answer</b><span>A relevant chatbot response</span></div></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About me</h2>
+  <div class="about-grid">
+    <p>I am an M.Sc. Data Science graduate with hands-on experience in Artificial Intelligence, Machine Learning, Generative AI, Python, SQL and data analysis. Through internships and academic projects I have developed AI chatbots, Retrieval-Augmented Generation (RAG) systems, recommendation systems, forecasting models and data-driven solutions.</p>
+    <p>I am interested in applying analytical and AI techniques to solve real-world problems. Outside of academics I have led student events and served in school leadership roles.</p>
+    <ul class="facts">
+      <li><i class="fa-solid fa-location-dot"></i> Kudroli, Mangalore</li>
+      <li><i class="fa-solid fa-graduation-cap"></i> M.Sc. Data Science, Christ University</li>
+      <li><i class="fa-solid fa-briefcase"></i> 3 internships in AI/ML</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section alt">
+  <h2>Education</h2>
+  <div class="cards two">
+    <article class="card">
+      <span class="date">2024 – 2026</span>
+      <h3>M.Sc. Data Science</h3>
+      <p>Christ University, Bengaluru</p>
+    </article>
+    <article class="card">
+      <span class="date">2021 – 2024</span>
+      <h3>B.Sc. Computer Science &amp; Statistics</h3>
+      <p>St Aloysius College, Mangalore</p>
+    </article>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>Technical skills</h2>
+  <h3 class="group">Programming and data tools</h3>
+  <div class="skills">
+    <div class="skill"><i class="fa-brands fa-python"></i>Python</div>
+    <div class="skill"><i class="fa-solid fa-database"></i>SQL</div>
+    <div class="skill"><i class="fa-solid fa-chart-line"></i>R</div>
+    <div class="skill"><i class="fa-solid fa-file-excel"></i>Excel</div>
+    <div class="skill"><i class="fa-solid fa-table"></i>Pandas</div>
+    <div class="skill"><i class="fa-solid fa-calculator"></i>NumPy</div>
+    <div class="skill"><i class="fa-solid fa-chart-pie"></i>Matplotlib</div>
+    <div class="skill"><i class="fa-solid fa-chart-column"></i>Power BI</div>
+  </div>
+  <h3 class="group">Analysis and AI</h3>
+  <div class="skills">
+    <div class="skill"><i class="fa-solid fa-broom"></i>Data cleaning</div>
+    <div class="skill"><i class="fa-solid fa-magnifying-glass-chart"></i>EDA</div>
+    <div class="skill"><i class="fa-solid fa-robot"></i>Machine learning</div>
+    <div class="skill"><i class="fa-solid fa-wand-magic-sparkles"></i>Generative AI</div>
+    <div class="skill"><i class="fa-solid fa-diagram-project"></i>RAG</div>
+    <div class="skill"><i class="fa-solid fa-link"></i>LangChain</div>
+    <div class="skill"><i class="fa-solid fa-bolt"></i>FAISS</div>
+    <div class="skill"><i class="fa-solid fa-pen-nib"></i>Prompt engineering</div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section alt">
+  <h2>Internships</h2>
+  <div class="timeline">
+    <article class="job">
+      <span class="date">Jun 2026 – Jul 2026</span>
+      <h3>AI/ML Intern, AIVORO Private Limited</h3>
+      <ul>
+        <li>Contributed to a Retrieval-Augmented Generation (RAG) system for AI chatbots.</li>
+        <li>Worked on document processing, information retrieval, vector-based semantic search and context integration to generate relevant chatbot responses.</li>
+        <li>Gained practical experience with Generative AI, LLMs, RAG architecture, Python and AI chatbot development.</li>
+      </ul>
+    </article>
+    <article class="job">
+      <span class="date">Feb 2026 – May 2026</span>
+      <h3>AI/ML Intern, CLIICXNET India Pvt. Ltd.</h3>
+      <ul>
+        <li>Developed AI/ML models for climate and weather intelligence.</li>
+        <li>Worked on rainfall forecasting, flood and drought probability estimation and wind-vector analysis.</li>
+        <li>Applied data preprocessing, feature engineering and model evaluation techniques.</li>
+      </ul>
+    </article>
+    <article class="job">
+      <span class="date">Apr 2024 – Jul 2024</span>
+      <h3>AI Intern, Christ University</h3>
+      <ul>
+        <li>Cleaned a large Amazon product dataset in Python, handling missing values, duplicates and inconsistent data.</li>
+        <li>Ran Exploratory Data Analysis (EDA) to find customer purchasing patterns and product trends.</li>
+        <li>Built a recommendation system with the Thompson Sampling (Multi-Armed Bandit) algorithm to optimise product recommendations.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="cards two">
+    <article class="card project">
+      <i class="fa-solid fa-book-open-reader pi"></i>
+      <h3>AI-Powered Study Assistant</h3>
+      <p>A document-based chatbot that uses semantic search to find and return information from study material.</p>
+      <div class="tags"><span>Python</span><span>LangChain</span><span>FAISS</span></div>
+    </article>
+    <article class="card project">
+      <i class="fa-solid fa-bolt-lightning pi"></i>
+      <h3>Energy Consumption Forecasting</h3>
+      <p>Forecasting models for energy consumption built with Prophet and Transformer-based techniques.</p>
+      <div class="tags"><span>Prophet</span><span>Transformers</span><span>Forecasting</span></div>
+    </article>
+    <article class="card project">
+      <i class="fa-solid fa-language pi"></i>
+      <h3>Voice Translation Bot</h3>
+      <p>A multilingual speech-to-speech translation system built with speech recognition APIs.</p>
+      <div class="tags"><span>Speech recognition</span><span>Translation</span></div>
+    </article>
+    <article class="card project">
+      <i class="fa-solid fa-image pi"></i>
+      <h3>Image Classification on Caltech-101</h3>
+      <p>An image classifier built with transfer learning on ResNet50.</p>
+      <div class="tags"><span>ResNet50</span><span>Transfer learning</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS AND ACHIEVEMENTS -->
+<section id="certifications" class="section alt">
+  <h2>Certifications and achievements</h2>
+  <div class="cols">
+    <div>
+      <h3 class="group">Certifications</h3>
+      <ul class="list">
+        <li><i class="fa-brands fa-aws"></i> AWS Certified Cloud Practitioner</li>
+        <li><i class="fa-solid fa-certificate"></i> OpenAI GPT Models, Infosys Springboard</li>
+        <li><i class="fa-solid fa-certificate"></i> Prompt Engineering, Infosys Springboard</li>
+        <li><i class="fa-solid fa-certificate"></i> Mathematics of Investment (Certificate Course), St Aloysius Evening College</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="group">Leadership and activities</h3>
+      <ul class="list">
+        <li><i class="fa-solid fa-users"></i> Event Head, Electriphy</li>
+        <li><i class="fa-solid fa-user-shield"></i> Discipline Minister, School Cabinet</li>
+        <li><i class="fa-solid fa-award"></i> Merit Certificate, St Aloysius College</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p class="lead dark">I am open to Data Scientist, Data Analyst and AI/ML roles. The quickest way to reach me is email.</p>
+  <div class="cards three">
+    <a class="card contact" href="mailto:vinal123sharma@gmail.com"><i class="fa-solid fa-envelope"></i><b>Email</b><span>vinal123sharma@gmail.com</span></a>
+    <a class="card contact" href="tel:+917899745349"><i class="fa-solid fa-phone"></i><b>Phone</b><span>+91 78997 45349</span></a>
+    <a class="card contact" href="https://linkedin.com/in/vinal-sharma-42556a314" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><b>LinkedIn</b><span>vinal-sharma-42556a314</span></a>
+  </div>
+  <p class="btn-row"><a class="btn primary" href="assets/Vinal_Resume.pdf" download><i class="fa-solid fa-download"></i> Download resume</a></p>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; <span id="year"></span> Vinal Sharma. Kudroli, Mangalore, India.</p>
+  <a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
